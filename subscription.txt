@@ -1,5 +1,6 @@
 #profile-title: oqi-vpn
-#announce: Сервис переехал на индивидуальные ссылки. Для получения напишите https://t.me/oqicess
+#announce: Сервис переехал на индивидуальные ссылки.
+#subscription-userinfo: total=0;
 #support-url: https://t.me/oqicess
 #profile-update-interval: 1
 #subscriptions-sort-type: ping
