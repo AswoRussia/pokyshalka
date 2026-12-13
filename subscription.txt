@@ -1,21 +1,13 @@
 #profile-title: oqi-vpn
-#announce: LOVE RKN
+#announce: Сервис переехал на индивидуальные ссылки. Для получения напишите https://t.me/oqicess
+#support-url: https://t.me/oqicess
 #profile-update-interval: 1
 #subscriptions-sort-type: ping
 #subscription-auto-update-enable: 1
 #subscription-auto-update-open-enable: 1
 #subscriptions-expand-now: 1
 #ping-result: time
-#subscription-userinfo: upload=0; download=0; total=0;
 #subscription-always-hwid-enable: 1
 
-vless://32d1d8ee-1e09-4c9e-a02b-fc327020df6b@178.83.31.182:443?type=tcp&security=reality&pbk=TYu_jZPZ1Yz49LFPUUMi1sW4wDdVyB2Wyrf7kV3kr1E&fp=qq&sni=anna.cdnvideo.work&flow=xtls-rprx-vision#🇸🇪Швеция?serverDescription=#Швеция
-vless://32d1d8ee-1e09-4c9e-a02b-fc327020df6b@sol6-2.crysoul.ru:24443?type=xhttp&security=reality&pbk=1iePkiOqBTI3fh6xX6Amtlxa6B2nMQ4m0IxQ5XfRR3U&fp=chrome&sni=sol6-2.crysoul.ru&sid=38e5dc95c47740e2&path=%2Fxhttp&mode=auto#🇳🇱Нидерланды?serverDescription=#Нидерланды
-vless://32d1d8ee-1e09-4c9e-a02b-fc327020df6b@80.93.187.11:8444?type=tcp&security=reality&pbk=Oo7V_t-k8oUuOEFcEHPRztMOMugPAdf5sFVGwErzPEA&fp=qq&sni=msk.cdnvideo.work&flow=xtls-rprx-vision#🇷🇺Обход?serverDescription=#Обход
-vless://32d1d8ee-1e09-4c9e-a02b-fc327020df6b@84.200.87.153:8443?type=grpc&security=reality&pbk=FEOoCHhJnM0zk41tjVlp0tiOjjI2ohR2F1EkhVQthUo&fp=chrome&sni=alexander.cdnvideo.work&serviceName=grpc-service&mode=gun#🇩🇪Германия?serverDescription=#Германия
-vless://32d1d8ee-1e09-4c9e-a02b-fc327020df6b@89.187.144.177:443?type=tcp&security=reality&pbk=Cd91rQSQWJhnMFikh9oWLl8hr9xhPTSCzCJBgl660Dw&fp=chrome&sni=vkcom.brawlstars.biz&sid=7ceb757c00fcf80b&flow=xtls-rprx-vision#🇨🇿Чехия?serverDescription=#Чехия
-vless://32d1d8ee-1e09-4c9e-a02b-fc327020df6b@200.234.79.234:443?type=xhttp&security=reality&pbk=PvoqCy9QDb5PDDM-S0qck7Db3LXi8jYeYyFHW0ZUqmY&fp=qq&sni=dongufito.pidoras-dns.xyz&path=%2Fapi%2Fv1%2Fkto&mode=auto#🇨🇭Швейцария?serverDescription=#Швейцария
-vless://32d1d8ee-1e09-4c9e-a02b-fc327020df6b@80.93.187.11:20002?type=tcp&security=reality&pbk=_0DoxdLu_90Mnyc-s_9tULAXG0U2P5cS2ZvDpzLiFUw&fp=qq&sni=dongufito.pidoras-dns.xyz&flow=xtls-rprx-vision#🇨🇭Швейцария?serverDescription=#Швейцария
-vless://32d1d8ee-1e09-4c9e-a02b-fc327020df6b@80.93.187.11:20001?type=tcp&security=reality&pbk=aUdJsZmGIQ1Rjo84KfA7H0w4AIoVHroiw6D33_IUFEE&fp=qq&sni=alexander.cdnvideo.work&flow=xtls-rprx-vision#🇩🇪Обход?serverDescription=#Обход
-vless://a202617e-5ac3-4b5c-8a8e-e1c6c7d485dd@ycdn.vkvideo.uk:443?type=xhttp&security=tls&fp=firefox&sni=ycdn.vkvideo.uk&host=ycdn.vkvideo.uk&path=%2Fhls%2Flive%2Fstream1%2F&mode=packet-up#☁️Белые списки?serverDescription=#Белые списки (тест)
-vless://a202617e-5ac3-4b5c-8a8e-e1c6c7d485dd@ee1.vkvideo.uk:443?type=tcp&security=reality&pbk=BSxWw5o1nhwIj_8GBo1lmvjeHpnwqBUvqXrFYH93SFk&fp=firefox&sni=ee1.vkvideo.uk&spx=%2F&flow=xtls-rprx-vision#🇪🇪Эстония?serverDescription=#Эстония (тест)
+vless://11111111-1111-1111-1111-111111111111@111.11.11.113:1?type=tcp&security=none#Сервис%20переехал
+vless://11111111-1111-1111-1111-111111111111@111.11.11.113:1?type=tcp&security=none#Теперь%20используются%20индивидуальные%20ссылки
